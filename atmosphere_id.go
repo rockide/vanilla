@@ -12,6 +12,7 @@ var AtmosphereId = mapset.NewThreadUnsafeSet(
 	"minecraft:end_atmospherics",
 	"minecraft:hell_atmospherics",
 	"minecraft:hot_atmospherics",
+	"minecraft:ice_caves_atmospherics",
 	"minecraft:ice_plains_spikes_atmospherics",
 	"minecraft:mangrove_swamp_atmospherics",
 	"minecraft:mesa_atmospherics",

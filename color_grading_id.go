@@ -10,6 +10,7 @@ var ColorGradingId = mapset.NewThreadUnsafeSet(
 	"minecraft:default_color_grading",
 	"minecraft:desert_color_grading",
 	"minecraft:hot_color_grading",
+	"minecraft:ice_caves_color_grading",
 	"minecraft:ice_plains_spikes_color_grading",
 	"minecraft:lush_caves_color_grading",
 	"minecraft:mangrove_swamp_color_grading",

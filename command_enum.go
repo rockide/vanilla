@@ -134,6 +134,7 @@ var CommandBoolGameRule = mapset.NewThreadUnsafeSet(
 	"showrecipemessages",
 	"projectilescanbreakblocks",
 	"tntexplosiondropdecay",
+	"invisiblearmor",
 )
 
 var CommandIntGameRule = mapset.NewThreadUnsafeSet(
