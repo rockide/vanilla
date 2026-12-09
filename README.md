@@ -1,6 +1,6 @@
 # Vanilla
 
-Minecraft version: v1.26.60.5
+Minecraft version: v1.26.70.3
 
 Provides a collection of Minecraft vanilla data in Go.
 
